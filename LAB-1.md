@@ -1,7 +1,3 @@
-Name : Hari Yadav
-Class Id: 15
- 
- 
 Introduction
 This lab assignment deals with understanding the concepts of hadoop - map reduce and also implementing a map reduce algorithm to find the mutual friends concept. The second part deals with comparison of Hbase and Cassandra based on a use case and user own data set.
 
