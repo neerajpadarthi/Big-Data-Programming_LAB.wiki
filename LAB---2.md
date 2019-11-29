@@ -24,13 +24,37 @@
 ![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-2.png)
 
 ## Running 10 Queries 
-###  Query 1: Find the number of games played in each Year
-###  Query 1: Find the number of games played in each Year
-###  Query 1: Find the number of games played in each Year
-###  Query 1: Find the number of games played in each Year
-###  Query 1: Find the number of games played in each Year
 
 ###  Query 1: Find the number of games played in each Year
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-3.png)
+
+###  Query 2: Finding the distinct stadium in the world cup dataset
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-4.png)
+
+###  Query 3: Find the top 10 maximum people attended stadiums
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-5.png)
+
+###  Query 4: Finding the Win Conditions and their distributions
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-6.png)
+
+###  Query 5: Sum of home goals scored and grouped by home team country 
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-7.png)
+
+###  Query 6: Sum of home goals scored in each phasing stage
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-8.png)
+
+###  Query 7: Display the max Home goals scored year wise
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-9.png)
+
+###  Query 8: pairing stage-wise matches with Away_Team
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-10.png)
+
+###  Query 9: Count the total no. of matches played in 2010 
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-11.png)
+
+###  Query 10: Describing mean, max, min of the Home_Team_Goals
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-12.png)
+
 
 
 
