@@ -82,6 +82,43 @@
 ![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-12.png)
 
 
+# Task - 3
+### Perform Word-Count on Twitter Streaming Data using Spark.
+
+* “tweepy” Package which we found on a Python Twitter developer site.
+* Twitter developer credentials to quickly grab the Twitter stream
+* The json.loads() method to find that “lang” key in the JSON version of the tweet.
+* collecting up Apache Spark Streaming to an incoming Twitter Stream
+* Filtering the tweets on a particular keywords
+* Capturing the tweets and filtering the tweets on specific keywords which are sports-related which are:-
+1.'sport'
+2.'cricket'
+3.'football'
+4.'baseball'
+5.'badminton'
+6.'golf'
+7.'hockey'
+8.'tennis' 
+* Next step is to parse the incoming JSON and filtered using key lookup for keywords used and checked for existence of those key words
+* Writing that final filtered stream out to the console(3rd Question - Socket.ipynb) which starting writing into loclhost:5551 and waits for the client connection 
+* Now, we will run the py(3rd Question - Word Count.ipynb) which creates a connection to the server
+* Here, we created a temporary table by following the below logic which is
+1. Did a flatmap operation on the dstreams and did split operation on the space characters.
+2. Now, filtered the words started with a hash tag '#'
+3. Did map operation to convert into lower case and created a tuple with values as 1
+4. Called a tweet function which creates a named tuple and on this we registered a temporary table 
+* Then performed the word count for the hashtags in the window range.
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/3-1.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/3-2.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/3-3.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/3-4.png)
+
+
+
+
+
+
 
 
 
