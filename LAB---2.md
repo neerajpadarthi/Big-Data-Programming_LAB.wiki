@@ -63,9 +63,23 @@
 
 ## Running 5 Queries RDD vs Data Frame
 
-###
-###
-###
+### Query 1 : For each Stadium finding out the no of goals
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-3.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-4.png)
+### Query 2 : Filter USA Countries
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-5.png)
+### Query 3 : Displaying the distinct Winners
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-6.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-7.png)
+### Query 4 : Displaying the records where Country and Winner is same
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-8.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-9.png)
+### Query 5 : Total People Attended in Each Year
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-10.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-11.png)
+
+## RDD VS DataFrames 
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-12.png)
 
 
 
