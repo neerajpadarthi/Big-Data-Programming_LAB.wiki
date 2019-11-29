@@ -13,7 +13,7 @@
 * Datasets:
 * 1.FIFA World Cup:https://www.kaggle.com/abecklas/fifa-world-cup#WorldCupMatches.csv
 * 2.Kickstarter Projects https://www.kaggle.com/kemical/kickstarter-projectsa.
-* Create a Spark  DataFrame  using one of the datasets and try to use all different StructType.
+* Create a Spark DataFrame using one of the datasets and try to use all different StructType.
 * b.Perform   10 intuitive questions in   Dataset   (e.g.: pattern recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of the box. 
 * c.Perform any 5 queries in Spark RDD’s and Spark  Data  Frames.  Compare the results. (  for  e.g. Selecting  no  of  times  Brazil  won  the  World Cup, Selecting  the Argentina WorldCup statistics, etc)
 
@@ -54,6 +54,18 @@
 
 ###  Query 10: Describing mean, max, min of the Home_Team_Goals
 ![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/2-12.png)
+
+
+## Loading the DataSet and creating RDD, Schema and converting the RDD to a data frame
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-1.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/7-2.png)
+
+## Running 5 Queries RDD vs Data Frame
+
+###
+###
+###
 
 
 
