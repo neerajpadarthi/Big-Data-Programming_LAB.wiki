@@ -5,6 +5,42 @@
 * Hiresh Jakkala - 11
 * Hari Y - 29
 
+
+# Task -1
+<Strong>Introduction:</Strong><br><br>
+This lab assignment consists of finding Facebook mutual friends using Spark as the first part.
+<br><br>
+<Strong>Objective:</Strong><br>
+1. MapReduce algorithm for finding Facebook common friends on Apache Spark<br>
+
+<Strong>Approach:</Strong><br>
+First, take the input as discussed in the use case as "A -> B C D, B -> A C D E, C -> A B D E, D -> A B C E, E -> B C D" Then in map phase find the mutual friends of two people. Group them based on the mutual pair key and finally reduce them to get the mutual friends list.
+
+<Strong>Workflow:</Strong><br>
+Create a mapper class as shown in the code snippet below. Each line of the input file is split based on "". Then its length is computed = 2, where the first part is source or base user and the rest of the split is considered as list of friends of the user. Then the keys are prepared as (A,B) or (B,A) based on the integer values of A & B in the input.
+![mapper](https://github.com/hbyadav/BigData/blob/master/BigDataLabAssignment2/MutualFriendCode.png)
+ 
+Create a reducer class where the data is grouped based on the key values (A,B) or (B,C) and their list of friends as produced. Then finally reduced to find the mutual friends of (A,B).
+
+A main method which acts as a driver to set mapper and reducer class which takes the input and produces the output.<br>
+
+Data set and Parameter
+The input file for this can be found at https://github.com/hbyadav/BigData/blob/master/BigDataLabAssignment2/facebook_combined.txt
+
+
+<Strong>Evaluation</Strong> <br>
+
+Map reduce is very efficient in finding the common/mutual friends of two users when their list of friends are grouped together and filtered using reduce operation
+<br>
+
+<Strong>Output:</Strong> <br>
+The snapshot for the output is given below<br>
+![mapper](https://github.com/hbyadav/BigData/blob/master/BigDataLabAssignment2/Screen%20Shot%202019-11-29%20at%206.21.43%20PM.png)
+
+<Strong>conclusion</Strong>
+
+Representing the mutual friends problem using the map reduce diagram:<br>
+![](https://github.com/hbyadav/BigData/blob/master/lab1/mapping%20conclusion.png)
 # Task -2 
 
 ## Objective
