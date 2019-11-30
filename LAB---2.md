@@ -3,7 +3,7 @@
 ## Team Members:
 * Neeraj Padarthi - 19
 * Hiresh Jakkala - 11
-* Hari Y - 29
+* Hari Yadav - 29
 
 
 # Task -1
