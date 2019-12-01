@@ -150,6 +150,25 @@ Representing the mutual friends problem using the map reduce diagram:<br>
 ![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/3-3.png)
 ![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/3-4.png)
 
+# Task -4 Spark Graphx Task (Optional)
+### Data Set Choosen -  Word Game Dataset
+
+* Perform Page Rank
+* State importance of using graphx on the chosen dataset
+* In the given dataset, after removing the duplicated rows in the selected columns we split the data into vertices and edges. 
+* For vertices, we have chosen author,id,word2,source,sourceID
+* For edges, we have chosen id as src,word2 as DST, source as the source and grouped with id,word2, source
+* The importance of using graphs is given the edge src and DST, we are going to find how associated is one group to another.
+* There is a field called weight which determines that group 1 and group 2 are the columns that we consider as source and destination.
+
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/4-1.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/4-2.png)
+![](https://github.com/neerajpadarthi/Big-Data-Programming_LAB/blob/master/Documentation/lab2/4-3.png)
+
+
+ 
+
+
 
 
 
